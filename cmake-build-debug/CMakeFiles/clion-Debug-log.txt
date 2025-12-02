@@ -1,0 +1,1 @@
+CMakeLists.txt not found in /Users/dikshakushwah0408icloud.com/CLionProjects/MyImageEditorProject2 Select CMakeLists.txt
